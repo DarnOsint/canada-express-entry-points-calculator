@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Canada Express Entry CRS Points Calculator 2025 — Free Immigration Score Tool</title>
+  <meta name="description" content="Free Canada Express Entry CRS points calculator for 2025. Instantly estimate your Comprehensive Ranking System score for Federal Skilled Worker, Canadian Experience Class, and more. No login required." />
+  <meta name="keywords" content="canada express entry points calculator 2025, crs score calculator canada, comprehensive ranking system calculator, express entry calculator free, canadian immigration points calculator, crs points calculator 2025, express entry score calculator canada, ircc points calculator, federal skilled worker points calculator, canadian experience class calculator, express entry draw score 2025" />
+  <meta name="author" content="DarnOsint" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://DarnOsint.github.io/canada-express-entry-points-calculator/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Canada Express Entry CRS Points Calculator 2025" />
+  <meta property="og:description" content="Free tool to instantly calculate your CRS score for Canada Express Entry. Includes all 4 sections, spouse factors, recent draw history, and personalized tips." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://DarnOsint.github.io/canada-express-entry-points-calculator/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Canada Express Entry CRS Points Calculator 2025" />
+  <meta name="twitter:description" content="Free Canada Express Entry CRS calculator. Instantly estimate your immigration score — no login required." />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Canada Express Entry CRS Points Calculator 2025",
+    "url": "https://DarnOsint.github.io/canada-express-entry-points-calculator/",
+    "description": "Free Comprehensive Ranking System (CRS) calculator for Canada Express Entry immigration. Covers all 4 scoring sections.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     HEADER
+═══════════════════════════════════════════════════════════════ -->
+<header>
+  <h1><span class="flag">🍁</span> Canada Express Entry CRS Calculator 2025</h1>
+  <p class="subtitle">Free Comprehensive Ranking System Score Tool — No Login Required</p>
+</header>
+
+<main>
+
+  <!-- ── SCORE PANEL ── -->
+  <div id="score-panel">
+    <div class="score-label">Your CRS Score</div>
+    <div class="score-num" id="total-score">0</div>
+
+    <div class="score-meter-wrap">
+      <div class="score-meter-track">
+        <div class="score-meter-fill" id="meter-fill" style="width:0%"></div>
+      </div>
+      <div class="score-meter-labels">
+        <span>0</span>
+        <span>300</span>
+        <span>500</span>
+        <span>700</span>
+        <span>900+</span>
+      </div>
+    </div>
+
+    <div class="score-breakdown">
+      <div class="sb-item">
+        <div class="sb-val" id="sb-secA">0</div>
+        <div class="sb-lbl">Section A<br>Core / Human Capital</div>
+      </div>
+      <div class="sb-item">
+        <div class="sb-val" id="sb-secB">0</div>
+        <div class="sb-lbl">Section B<br>Spouse Factors</div>
+      </div>
+      <div class="sb-item">
+        <div class="sb-val" id="sb-secC">0</div>
+        <div class="sb-lbl">Section C<br>Skill Transferability</div>
+      </div>
+      <div class="sb-item">
+        <div class="sb-val" id="sb-secD">0</div>
+        <div class="sb-lbl">Section D<br>Additional Points</div>
+      </div>
+    </div>
+
+    <div class="cutoff-bar" style="margin-top:0.9rem;">
+      <span style="font-size:0.75rem; color:var(--muted);">Typical cutoffs:</span>
+      <span class="cutoff-pill"><span class="cp-dot" style="background:var(--accent)"></span>FSW 490–510</span>
+      <span class="cutoff-pill"><span class="cp-dot" style="background:var(--accent2)"></span>CEC 488–530</span>
+      <span class="cutoff-pill"><span class="cp-dot" style="background:var(--yellow)"></span>Trades 375–400</span>
+      <span class="cutoff-pill"><span class="cp-dot" style="background:var(--green)"></span>PNP 785–800</span>
+    </div>
+  </div>
+
+  <!-- ── MARITAL STATUS ── -->
+  <div class="card" id="card-marital">
+    <div class="card-header">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Marital Status
+      </h2>
+      <svg class="chevron" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <div class="card-body">
+      <div class="field">
+        <label for="maritalStatus">Select your status</label>
+        <div class="select-wrapper">
+          <select id="maritalStatus">
+            <option value="single">Single / Divorced / Widowed / Separated</option>
+            <option value="married-no-spouse">Married or Common-law — Spouse NOT accompanying</option>
+            <option value="married-with-spouse">Married or Common-law — Spouse IS accompanying</option>
+          </select>
+        </div>
+      </div>
+      <p style="font-size:0.8rem; color:var(--muted);">
+        If your spouse or common-law partner will accompany you to Canada, select the third option. Their education, language, and Canadian work experience will also be scored.
+      </p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION A — CORE / HUMAN CAPITAL
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="card" id="card-secA">
+    <div class="card-header">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Section A — Core / Human Capital
+        <span class="section-badge">Max 500 / 460</span>
+      </h2>
+      <span class="section-score" id="score-secA">0 pts</span>
+      <svg class="chevron" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <div class="card-body">
+
+      <!-- Age -->
+      <div class="field">
+        <label for="age">
+          Age
+          <span class="pts" style="font-size:0.72rem;">(17 or under = 0 pts; 18–29 peak = 90–95 pts; 44+ = 0 pts)</span>
+        </label>
+        <input type="number" id="age" min="15" max="99" value="28" placeholder="e.g. 28" />
+      </div>
+
+      <!-- Education -->
+      <div class="field">
+        <label for="education">Highest Level of Education</label>
+        <div class="select-wrapper">
+          <select id="education">
+            <option value="0">Less than secondary / high school</option>
+            <option value="1">Secondary diploma (high school graduation)</option>
+            <option value="2">1-year post-secondary program</option>
+            <option value="3">2-year post-secondary program</option>
+            <option value="4">Bachelor's degree / 3+ year program</option>
+            <option value="5">Two or more post-secondary degrees (one 3+ years)</option>
+            <option value="6">Master's degree or professional degree</option>
+            <option value="7">Doctoral degree (PhD)</option>
+          </select>
+        </div>
+        <p style="font-size:0.75rem; color:var(--muted); margin-top:0.2rem;">Foreign credentials must have an Educational Credential Assessment (ECA) to be counted.</p>
+      </div>
+
+      <!-- First Official Language -->
+      <div class="field">
+        <label>First Official Language (English or French) — CLB Level per Skill</label>
+        <div class="lang-grid">
+          <div class="field">
+            <label for="l1Speaking">Speaking</label>
+            <div class="select-wrapper">
+              <select id="l1Speaking">
+                <option value="0">CLB 0–4 (0 pts)</option>
+                <option value="5">CLB 5 (6 pts)</option>
+                <option value="6">CLB 6 (9 pts)</option>
+                <option value="7" selected>CLB 7 (17 pts)</option>
+                <option value="8">CLB 8 (23 pts)</option>
+                <option value="9">CLB 9 (31 pts)</option>
+                <option value="10">CLB 10+ (34 pts)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="l1Listening">Listening</label>
+            <div class="select-wrapper">
+              <select id="l1Listening">
+                <option value="0">CLB 0–4 (0 pts)</option>
+                <option value="5">CLB 5 (6 pts)</option>
+                <option value="6">CLB 6 (9 pts)</option>
+                <option value="7" selected>CLB 7 (17 pts)</option>
+                <option value="8">CLB 8 (23 pts)</option>
+                <option value="9">CLB 9 (31 pts)</option>
+                <option value="10">CLB 10+ (34 pts)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="l1Reading">Reading</label>
+            <div class="select-wrapper">
+              <select id="l1Reading">
+                <option value="0">CLB 0–4 (0 pts)</option>
+                <option value="5">CLB 5 (6 pts)</option>
+                <option value="6">CLB 6 (9 pts)</option>
+                <option value="7" selected>CLB 7 (17 pts)</option>
+                <option value="8">CLB 8 (23 pts)</option>
+                <option value="9">CLB 9 (31 pts)</option>
+                <option value="10">CLB 10+ (34 pts)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="l1Writing">Writing</label>
+            <div class="select-wrapper">
+              <select id="l1Writing">
+                <option value="0">CLB 0–4 (0 pts)</option>
+                <option value="5">CLB 5 (6 pts)</option>
+                <option value="6">CLB 6 (9 pts)</option>
+                <option value="7" selected>CLB 7 (17 pts)</option>
+                <option value="8">CLB 8 (23 pts)</option>
+                <option value="9">CLB 9 (31 pts)</option>
+                <option value="10">CLB 10+ (34 pts)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:0.75rem; color:var(--muted); margin-top:0.3rem;">IELTS: G7=CLB9, G6.5=CLB8, G6=CLB7, G5.5=CLB6 · CELPIP: each band = CLB band · TEF/TCF for French</p>
+      </div>
+
+      <!-- Second Official Language -->
+      <div class="field">
+        <label>Second Official Language — CLB Level per Skill <span style="color:var(--muted); font-size:0.75rem;">(max 24 pts / 22 with spouse)</span></label>
+        <div class="lang-grid">
+          <div class="field">
+            <label for="l2Speaking">Speaking</label>
+            <div class="select-wrapper">
+              <select id="l2Speaking">
+                <option value="0" selected>CLB 0–4 (0 pts)</option>
+                <option value="5">CLB 5 (1 pt)</option>
+                <option value="6">CLB 6 (1 pt)</option>
+                <option value="7">CLB 7 (3 pts)</option>
+                <option value="8">CLB 8 (3 pts)</option>
+                <option value="9">CLB 9+ (6 pts)</option>
+                <option value="10">CLB 10+ (6 pts)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="l2Listening">Listening</label>
+            <div class="select-wrapper">
+              <select id="l2Listening">
+                <option value="0" selected>CLB 0–4 (0 pts)</option>
+                <option value="5">CLB 5 (1 pt)</option>
+                <option value="6">CLB 6 (1 pt)</option>
+                <option value="7">CLB 7 (3 pts)</option>
+                <option value="8">CLB 8 (3 pts)</option>
+                <option value="9">CLB 9+ (6 pts)</option>
+                <option value="10">CLB 10+ (6 pts)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="l2Reading">Reading</label>
+            <div class="select-wrapper">
+              <select id="l2Reading">
+                <option value="0" selected>CLB 0–4 (0 pts)</option>
+                <option value="5">CLB 5 (1 pt)</option>
+                <option value="6">CLB 6 (1 pt)</option>
+                <option value="7">CLB 7 (3 pts)</option>
+                <option value="8">CLB 8 (3 pts)</option>
+                <option value="9">CLB 9+ (6 pts)</option>
+                <option value="10">CLB 10+ (6 pts)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="l2Writing">Writing</label>
+            <div class="select-wrapper">
+              <select id="l2Writing">
+                <option value="0" selected>CLB 0–4 (0 pts)</option>
+                <option value="5">CLB 5 (1 pt)</option>
+                <option value="6">CLB 6 (1 pt)</option>
+                <option value="7">CLB 7 (3 pts)</option>
+                <option value="8">CLB 8 (3 pts)</option>
+                <option value="9">CLB 9+ (6 pts)</option>
+                <option value="10">CLB 10+ (6 pts)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Canadian Work Experience -->
+      <div class="two-col">
+        <div class="field">
+          <label for="canadianWork">Canadian Work Experience (years in NOC TEER 0–3)</label>
+          <div class="select-wrapper">
+            <select id="canadianWork">
+              <option value="0">None (0 pts)</option>
+              <option value="1">1 year (40 pts)</option>
+              <option value="2">2–3 years (53 pts)</option>
+              <option value="3">3 years (53 pts)</option>
+              <option value="4">4–5 years (64 pts)</option>
+              <option value="5">5 years (64 pts)</option>
+              <option value="6">6+ years (72 pts)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="foreignWork">Foreign Work Experience (years in NOC TEER 0–3)</label>
+          <div class="select-wrapper">
+            <select id="foreignWork">
+              <option value="0">None</option>
+              <option value="1">1–2 years</option>
+              <option value="2">2 years</option>
+              <option value="3">3+ years</option>
+            </select>
+          </div>
+          <p style="font-size:0.72rem; color:var(--muted); margin-top:0.2rem;">Used in Section C skill transferability — not directly scored in Section A.</p>
+        </div>
+      </div>
+
+    </div>
+  </div><!-- /card-secA -->
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION B — SPOUSE FACTORS
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="card" id="card-secB">
+    <div class="card-header">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M21 21v-2a4 4 0 0 0-3-3.87"/></svg>
+        Section B — Spouse / Common-law Partner Factors
+        <span class="section-badge">Max 40</span>
+      </h2>
+      <span class="section-score" id="score-secB">0 pts</span>
+      <svg class="chevron" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <div class="card-body">
+
+      <div id="spouse-section">
+        <!-- Spouse Education -->
+        <div class="field" style="margin-bottom:0.8rem;">
+          <label for="spouseEducation">Spouse / Partner — Highest Education Level</label>
+          <div class="select-wrapper">
+            <select id="spouseEducation">
+              <option value="0">Less than secondary (0 pts)</option>
+              <option value="1">Secondary diploma (2 pts)</option>
+              <option value="2">1-year post-secondary (6 pts)</option>
+              <option value="3">2-year post-secondary (7 pts)</option>
+              <option value="4">Bachelor's / 3-year degree (8 pts)</option>
+              <option value="5">Two or more degrees, one 3yr+ (9 pts)</option>
+              <option value="6">Master's or professional degree (10 pts)</option>
+              <option value="7">PhD (10 pts)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Spouse Language -->
+        <div class="field" style="margin-bottom:0.8rem;">
+          <label>Spouse / Partner — First Official Language CLB per Skill <span style="color:var(--muted); font-size:0.72rem;">(max 20 pts)</span></label>
+          <div class="lang-grid">
+            <div class="field">
+              <label for="sl1Speaking">Speaking</label>
+              <div class="select-wrapper">
+                <select id="sl1Speaking">
+                  <option value="0" selected>CLB 0–4 (0 pts)</option>
+                  <option value="5">CLB 5 (1 pt)</option>
+                  <option value="6">CLB 6 (1 pt)</option>
+                  <option value="7">CLB 7 (3 pts)</option>
+                  <option value="8">CLB 8 (3 pts)</option>
+                  <option value="9">CLB 9 (5 pts)</option>
+                  <option value="10">CLB 10+ (5 pts)</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="sl1Listening">Listening</label>
+              <div class="select-wrapper">
+                <select id="sl1Listening">
+                  <option value="0" selected>CLB 0–4 (0 pts)</option>
+                  <option value="5">CLB 5 (1 pt)</option>
+                  <option value="6">CLB 6 (1 pt)</option>
+                  <option value="7">CLB 7 (3 pts)</option>
+                  <option value="8">CLB 8 (3 pts)</option>
+                  <option value="9">CLB 9 (5 pts)</option>
+                  <option value="10">CLB 10+ (5 pts)</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="sl1Reading">Reading</label>
+              <div class="select-wrapper">
+                <select id="sl1Reading">
+                  <option value="0" selected>CLB 0–4 (0 pts)</option>
+                  <option value="5">CLB 5 (1 pt)</option>
+                  <option value="6">CLB 6 (1 pt)</option>
+                  <option value="7">CLB 7 (3 pts)</option>
+                  <option value="8">CLB 8 (3 pts)</option>
+                  <option value="9">CLB 9 (5 pts)</option>
+                  <option value="10">CLB 10+ (5 pts)</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="sl1Writing">Writing</label>
+              <div class="select-wrapper">
+                <select id="sl1Writing">
+                  <option value="0" selected>CLB 0–4 (0 pts)</option>
+                  <option value="5">CLB 5 (1 pt)</option>
+                  <option value="6">CLB 6 (1 pt)</option>
+                  <option value="7">CLB 7 (3 pts)</option>
+                  <option value="8">CLB 8 (3 pts)</option>
+                  <option value="9">CLB 9 (5 pts)</option>
+                  <option value="10">CLB 10+ (5 pts)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Spouse Canadian Work -->
+        <div class="field">
+          <label for="spouseCanWork">Spouse / Partner — Canadian Work Experience</label>
+          <div class="select-wrapper">
+            <select id="spouseCanWork">
+              <option value="0">None (0 pts)</option>
+              <option value="1">1 year (5 pts)</option>
+              <option value="2">2–3 years (7 pts)</option>
+              <option value="3">3 years (7 pts)</option>
+              <option value="4">4–5 years (9 pts)</option>
+              <option value="5">5 years (9 pts)</option>
+              <option value="6">6+ years (11 pts)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shown when no accompanying spouse selected -->
+      <div id="no-spouse-msg">
+        <p style="color:var(--muted); font-size:0.85rem;">Section B only applies if your spouse or common-law partner will accompany you. Select <strong style="color:var(--text);">Spouse IS accompanying</strong> in the Marital Status section above.</p>
+      </div>
+
+    </div>
+  </div><!-- /card-secB -->
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION C — SKILL TRANSFERABILITY
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="card" id="card-secC">
+    <div class="card-header">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        Section C — Skill Transferability
+        <span class="section-badge">Max 100</span>
+      </h2>
+      <span class="section-score" id="score-secC">0 pts</span>
+      <svg class="chevron" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <div class="card-body">
+      <p style="font-size:0.82rem; color:var(--muted); margin-bottom:0.4rem;">
+        Skill transferability points are calculated automatically from your education, language, and work experience entries above. Only one additional input is needed below:
+      </p>
+
+      <div class="field">
+        <label style="display:flex; align-items:flex-start; gap:0.7rem; cursor:pointer; text-transform:none; letter-spacing:0;">
+          <input type="checkbox" id="tradesCert" style="width:18px; height:18px; margin-top:2px; cursor:pointer; accent-color:var(--accent);" />
+          <span>
+            <strong>Certificate of Qualification (Skilled Trades)</strong><br>
+            <span style="font-weight:400; font-size:0.8rem; color:var(--muted);">Do you hold a Canadian certificate of qualification in a trade occupation? (CLB 5+ = 25 pts; CLB 7+ = 50 pts)</span>
+          </span>
+        </label>
+      </div>
+
+      <div style="background:var(--bg); border-radius:8px; padding:0.8rem 1rem; font-size:0.8rem; color:var(--muted); margin-top:0.4rem; line-height:1.7;">
+        <strong style="color:var(--text); display:block; margin-bottom:0.3rem;">How Section C is calculated:</strong>
+        <ul style="padding-left:1.2rem; display:flex; flex-direction:column; gap:0.2rem;">
+          <li><strong style="color:var(--text);">Education + Language (CLB 7+):</strong> Post-secondary 1–2yr = 25 pts; Post-secondary 3yr+ = 50 pts</li>
+          <li><strong style="color:var(--text);">Education + Language (CLB 5–6):</strong> 13–25 pts respectively</li>
+          <li><strong style="color:var(--text);">Foreign work (1–2yr) + Language (CLB 7+):</strong> 25 pts; CLB 5+ = 13 pts</li>
+          <li><strong style="color:var(--text);">Foreign work (3yr+) + Language (CLB 7+):</strong> 50 pts; CLB 5+ = 25 pts</li>
+          <li><strong style="color:var(--text);">Foreign work + Canadian work (combo):</strong> 13–25 pts</li>
+          <li><strong style="color:var(--text);">Certificate of qualification (trades):</strong> 25–50 pts</li>
+          <li>Section C maximum: <strong style="color:var(--accent2);">100 pts</strong></li>
+        </ul>
+      </div>
+
+    </div>
+  </div><!-- /card-secC -->
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION D — ADDITIONAL POINTS
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="card" id="card-secD">
+    <div class="card-header">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        Section D — Additional Points
+        <span class="section-badge">Max 600</span>
+      </h2>
+      <span class="section-score" id="score-secD">0 pts</span>
+      <svg class="chevron" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <div class="card-body">
+
+      <!-- PNP -->
+      <div class="field">
+        <label style="display:flex; align-items:flex-start; gap:0.7rem; cursor:pointer; text-transform:none; letter-spacing:0;">
+          <input type="checkbox" id="pnp" style="width:18px; height:18px; margin-top:2px; cursor:pointer; accent-color:var(--accent);" />
+          <span>
+            <strong>Provincial Nominee Program (PNP) — +600 pts</strong><br>
+            <span style="font-weight:400; font-size:0.8rem; color:var(--muted);">Do you have a valid provincial or territorial nomination? This nearly guarantees an ITA.</span>
+          </span>
+        </label>
+      </div>
+
+      <!-- Job Offer -->
+      <div class="field">
+        <label for="jobOffer">Valid Job Offer in Canada</label>
+        <div class="select-wrapper">
+          <select id="jobOffer">
+            <option value="none">No valid job offer (0 pts)</option>
+            <option value="noc00">Yes — NOC TEER 0, Group 00 (Senior managers, senior government) — +200 pts</option>
+            <option value="other">Yes — Other NOC TEER 0, 1, 2, or 3 — +50 pts</option>
+          </select>
+        </div>
+        <p style="font-size:0.72rem; color:var(--muted); margin-top:0.2rem;">Job offer must be supported by an LMIA, or be in an LMIA-exempt category. Employer must be listed in the job bank or use supporting documents.</p>
+      </div>
+
+      <!-- Canadian Study -->
+      <div class="field">
+        <label for="studyCanada">Canadian Post-secondary Study</label>
+        <div class="select-wrapper">
+          <select id="studyCanada">
+            <option value="0">No Canadian post-secondary study (0 pts)</option>
+            <option value="1yr">1-year program or longer (15 pts)</option>
+            <option value="2yr">2-year program or longer (30 pts)</option>
+          </select>
+        </div>
+        <p style="font-size:0.72rem; color:var(--muted); margin-top:0.2rem;">Study must be at a recognized Canadian post-secondary institution with a valid study permit.</p>
+      </div>
+
+      <!-- Sibling -->
+      <div class="field">
+        <label style="display:flex; align-items:flex-start; gap:0.7rem; cursor:pointer; text-transform:none; letter-spacing:0;">
+          <input type="checkbox" id="sibling" style="width:18px; height:18px; margin-top:2px; cursor:pointer; accent-color:var(--accent);" />
+          <span>
+            <strong>Sibling in Canada — +15 pts</strong><br>
+            <span style="font-weight:400; font-size:0.8rem; color:var(--muted);">Do you (or your accompanying spouse) have a brother or sister who is a Canadian citizen or permanent resident, aged 18+, and residing in Canada?</span>
+          </span>
+        </label>
+      </div>
+
+      <!-- French Language Bonus -->
+      <div class="field">
+        <label>French Language Bonus — CLB Level per Skill <span style="color:var(--muted); font-size:0.72rem;">(CLB 7+ all 4 skills = up to 50 pts)</span></label>
+        <div class="lang-grid">
+          <div class="field">
+            <label for="frSpeaking">Speaking</label>
+            <div class="select-wrapper">
+              <select id="frSpeaking">
+                <option value="0" selected>Below CLB 7 (0 pts)</option>
+                <option value="7">CLB 7+</option>
+                <option value="8">CLB 8</option>
+                <option value="9">CLB 9</option>
+                <option value="10">CLB 10+</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="frListening">Listening</label>
+            <div class="select-wrapper">
+              <select id="frListening">
+                <option value="0" selected>Below CLB 7 (0 pts)</option>
+                <option value="7">CLB 7+</option>
+                <option value="8">CLB 8</option>
+                <option value="9">CLB 9</option>
+                <option value="10">CLB 10+</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="frReading">Reading</label>
+            <div class="select-wrapper">
+              <select id="frReading">
+                <option value="0" selected>Below CLB 7 (0 pts)</option>
+                <option value="7">CLB 7+</option>
+                <option value="8">CLB 8</option>
+                <option value="9">CLB 9</option>
+                <option value="10">CLB 10+</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="frWriting">Writing</label>
+            <div class="select-wrapper">
+              <select id="frWriting">
+                <option value="0" selected>Below CLB 7 (0 pts)</option>
+                <option value="7">CLB 7+</option>
+                <option value="8">CLB 8</option>
+                <option value="9">CLB 9</option>
+                <option value="10">CLB 10+</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:0.75rem; color:var(--muted); margin-top:0.3rem;">
+          French CLB 7+ all 4 skills + English CLB 5+ = <strong style="color:var(--accent2);">50 pts</strong> &nbsp;|&nbsp; French CLB 7+ all 4 skills (no English) = <strong style="color:var(--accent2);">25 pts</strong>
+        </p>
+      </div>
+
+    </div>
+  </div><!-- /card-secD -->
+
+  <!-- ═══════════════════════════════════════════════════════════
+       IMPROVEMENT TIPS
+  ═══════════════════════════════════════════════════════════ -->
+  <div id="tips-panel">
+    <h2>💡 Ways to Improve Your Score</h2>
+    <div id="tips-list">
+      <p style="color:var(--muted); font-size:0.85rem;">Fill in your profile above to see personalized tips.</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       RECENT DRAWS TABLE
+  ═══════════════════════════════════════════════════════════ -->
+  <div id="draws-panel">
+    <h2>📊 Recent Express Entry Draw History (2024–2025)</h2>
+    <div class="draws-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Draw Date</th>
+            <th>Round</th>
+            <th>Min. CRS</th>
+            <th>Invited</th>
+            <th>Program</th>
+            <th>vs. Your Score</th>
+          </tr>
+        </thead>
+        <tbody id="draws-tbody"></tbody>
+      </table>
+    </div>
+    <p style="font-size:0.75rem; color:var(--muted); margin-top:0.6rem;">
+      Source: IRCC Express Entry draw results. Data may not reflect the most recent draw.
+      Always verify at <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html" target="_blank" rel="noopener">canada.ca</a>.
+    </p>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       DONATE BANNER
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="donate-banner">
+    <h3>💖 Support This Free Tool</h3>
+    <p>This calculator is 100% free with no ads and no tracking. If it helped you, consider a small donation to keep it running:</p>
+    <p style="margin-top:0.5rem;"><strong>Bitcoin (BTC):</strong></p>
+    <div class="donate-addr">bc1pzwa89e05x3ym25729tdduc0t77ktpe2xf24mwlw6ryamx3dz6v9q478eul</div>
+    <p style="margin-top:0.4rem;"><strong>Solana (SOL):</strong></p>
+    <div class="donate-addr">DScse4Skd1JpW3sc7RrdMeJdZVkUpXw6X98B28Uv9Gmp</div>
+    <p style="margin-top:0.5rem; color:var(--muted); font-size:0.78rem;">Thank you for your support! 🙏</p>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       DISCLAIMER
+  ═══════════════════════════════════════════════════════════ -->
+  <div class="disclaimer">
+    <strong>⚠️ Disclaimer:</strong> This tool is for <strong>informational and educational purposes only</strong>.
+    CRS point tables are based on publicly available IRCC data as of early 2025 and may not reflect recent regulatory
+    changes. This calculator does <strong>not</strong> constitute legal or immigration advice. Always verify your score
+    using the official
+    <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/come-canada-tool.html" target="_blank" rel="noopener" style="color:var(--accent);">IRCC Come to Canada tool</a>
+    and consult a <strong>Regulated Canadian Immigration Consultant (RCIC)</strong> or licensed immigration lawyer
+    before making any immigration decisions.
+  </div>
+
+</main>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════════════════ -->
+<footer>
+  <p>
+    <strong style="color:var(--text);">Canada Express Entry CRS Calculator 2025</strong> &nbsp;·&nbsp;
+    <a href="https://github.com/DarnOsint/canada-express-entry-points-calculator" target="_blank" rel="noopener">GitHub</a>
+    &nbsp;·&nbsp; MIT License &nbsp;·&nbsp; No tracking, no cookies, 100% client-side
+  </p>
+  <p style="margin-top:0.4rem;">
+    Keywords: canada express entry points calculator 2025 · crs score calculator canada · comprehensive ranking system calculator · express entry calculator free · ircc points calculator
+  </p>
+</footer>
+
+<script>
+  // Wire up the no-spouse-msg visibility on load
+  document.addEventListener('DOMContentLoaded', function() {
+    var ms = document.getElementById('maritalStatus');
+    function toggleSpouseMsg() {
+      var hasSpouse = ms.value === 'married-with-spouse';
+      document.getElementById('no-spouse-msg').style.display = hasSpouse ? 'none' : 'block';
+    }
+    ms.addEventListener('change', toggleSpouseMsg);
+    toggleSpouseMsg();
+  });
+</script>
+<script src="script.js"></script>
+</body>
+</html>
